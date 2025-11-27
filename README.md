@@ -1,11 +1,46 @@
-# Sample Snack app
+# 🌳 App de Árvores — Projeto React Native
 
-Open the `App.js` file to start writing some code. You can preview the changes directly on your phone or tablet by scanning the **QR code** or use the iOS or Android emulators. When you're done, click **Save** and share the link!
+Este projeto é um aplicativo desenvolvido em **React Native com Expo**, voltado para estudos e prática de desenvolvimento mobile.  
+O app possui organização modular com componentes reutilizáveis, arquivos de assets e estrutura clara para evolução do projeto.
 
-When you're ready to see everything that Expo provides (or if you want to use your own editor) you can **Download** your project and use it with [expo cli](https://docs.expo.dev/get-started/installation/#expo-cli)).
+## 📁 Estrutura do Projeto
 
-All projects created in Snack are publicly available, so you can easily share the link to this project via link, or embed it on a web page with the `<>` button.
+```bash
+arvore/
+├── App.js
+├── index.js
+├── app.json
+├── package.json
+├── assets/
+├── components/
+├── src/
+└── README.md
+```
 
-If you're having problems, you can tweet to us [@expo](https://twitter.com/expo) or ask in our [forums](https://forums.expo.dev/c/expo-dev-tools/61) or [Discord](https://chat.expo.dev/).
 
-Snack is Open Source. You can find the code on the [GitHub repo](https://github.com/expo/snack).
+## 🚀 Tecnologias Utilizadas
+- **React Native**
+- **Expo**
+- **JavaScript**
+- Componentização com **React**
+- Organização por pastas em **src** e **components**
+
+
+## 📦 Scripts Disponíveis
+
+**Dentro do package.json:**
+*expo start → inicia o projeto*
+
+
+## 🖼️ Assets e Componentes
+
+*O projeto contém:*
+
+- Pasta assets/ para imagens e mídias
+- Pasta components/ para elementos reutilizáveis
+- Pasta src/ para organização interna do app
+
+## 👥 Desenvolvido por:
+- Beatriz de Andrade Leite e Sophia Rosa da Silva Machado - 2025
+
+*Este projeto foi desenvolvido para fins acadêmicos na Etec Fernando Prestes - Extensão Fatec.*
